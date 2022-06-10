@@ -1,5 +1,8 @@
 The following ideas for Bim achievements have been mooted:
 
+- [ ] ride at least _n_ unique vehicles with repdigit numbers
+- [ ] ride at least _n_ unique vehicles with palindrome (but not repdigit) numbers
+
 - [x] be the first to ride a given vehicle
 - [x] be the first to ride more than _n_ vehicles
 - [x] be the first to ride a specific vehicle type (not implemented)
